@@ -27,38 +27,24 @@ export default function AboutPage() {
         crumbs={crumbs}
       />
       <article className="mx-auto max-w-7xl px-5 py-16">
-        <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
-          <div className="max-w-3xl text-base leading-relaxed text-steel md:text-lg">
-            <p>
-              {company.legalName} is a UAE-based engineering and project services company, with branch offices in Chennai, India and Nigeria. The work runs from BID engineering and technical clarification through Pre-FEED, FEED, detailed engineering, procurement support, construction, commissioning, start-up and as-built documentation.
-            </p>
-            <p className="mt-4">
-              Particular depth is described for FPSO brownfield modifications and onshore refinery projects. Multidisciplinary engineering disciplines are delivered as one set, with technical safety held inside the quality and HSE system.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
-              <Link href="/leadership" className="text-navy underline decoration-bronze underline-offset-4">
-                Leadership
-              </Link>
-              <Link href="/engineering-disciplines" className="text-navy underline decoration-bronze underline-offset-4">
-                Our expertise
-              </Link>
-              <Link href="/quality-safety" className="text-navy underline decoration-bronze underline-offset-4">
-                Quality and safety
-              </Link>
-              <Link href="/vision-mission-values" className="text-navy underline decoration-bronze underline-offset-4">
-                Vision, mission and values
-              </Link>
-            </div>
-          </div>
-          <aside className="border-t-2 border-bronze bg-white p-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Leadership</p>
-            <h2 className="mt-3 font-display text-3xl text-navy">Rajesh M. Sarkate</h2>
-            <p className="mt-2 text-sm text-steel">General Manager – Projects</p>
-            <p className="mt-4 text-sm leading-relaxed text-steel">More than 31 years in PMC, EPC, greenfield and brownfield work. That figure is his career, not the age of the company.</p>
-            <Link href="/leadership" className="mt-5 inline-flex text-sm font-semibold text-navy underline decoration-bronze underline-offset-4">
-              Read the profile
+        <div className="max-w-3xl text-base leading-relaxed text-steel md:text-lg">
+          <p>
+            {company.legalName} is a UAE-based engineering and project services company, with branch offices in Chennai, India and Nigeria. The work runs from BID engineering and technical clarification through Pre-FEED, FEED, detailed engineering, procurement support, construction, commissioning, start-up and as-built documentation.
+          </p>
+          <p className="mt-4">
+            Particular depth is described for FPSO brownfield modifications and onshore refinery projects. Multidisciplinary engineering disciplines are delivered as one set, with technical safety held inside the quality and HSE system.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
+            <Link href="/engineering-disciplines" className="text-navy underline decoration-bronze underline-offset-4">
+              Our expertise
             </Link>
-          </aside>
+            <Link href="/quality-safety" className="text-navy underline decoration-bronze underline-offset-4">
+              Quality and safety
+            </Link>
+            <Link href="/vision-mission-values" className="text-navy underline decoration-bronze underline-offset-4">
+              Vision, mission and values
+            </Link>
+          </div>
         </div>
         <h2 className="mt-16 font-display text-3xl text-navy">Offices</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-3">

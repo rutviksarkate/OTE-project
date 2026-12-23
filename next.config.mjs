@@ -24,6 +24,7 @@ const nextConfig = {
       { source: "/projects.html", destination: "/projects", permanent: true },
       { source: "/career.html", destination: "/careers-enquiries", permanent: true },
       { source: "/contact.html", destination: "/contact", permanent: true },
+      { source: "/leadership", destination: "/about", permanent: true },
     ];
   },
   async headers() {

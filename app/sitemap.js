@@ -4,7 +4,6 @@ import { company } from "@/lib/site";
 const paths = [
   ["/", 1],
   ["/about", 0.8],
-  ["/leadership", 0.6],
   ["/engineering-disciplines", 0.8],
   ["/quality-safety", 0.7],
   ["/certifications", 0.6],

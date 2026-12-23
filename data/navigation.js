@@ -11,7 +11,6 @@ export const primaryNav = [
     summary: "A UAE engineering company working across offshore facilities, refineries and energy infrastructure.",
     links: [
       { href: "/about", label: "Company Overview", text: "Who the company is, and where it works from." },
-      { href: "/leadership", label: "Leadership", text: "General Manager – Projects." },
       { href: "/engineering-disciplines", label: "Our Expertise", text: "Multidisciplinary engineering disciplines, delivered as one set." },
       { href: "/quality-safety", label: "Quality & Safety", text: "ISO 9001, ISO 14001 and ISO 45001." },
     ],
